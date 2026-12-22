@@ -17,8 +17,13 @@ Android & Windows developer. I build Kotlin/Compose apps, small web tools and th
 
 ## Open-source contributions
 
-- **[anomalyco/browse](https://github.com/anomalyco/browse)** — filed 4 issues on the Firefox WebExtension driver (isolated-world scripts, console capture, network-quiet, docs); 3 were fixed upstream in #622–#624, console capture is in review as PR #625.
-- **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** — filed 5 reproduced bugs (#204–#208: App Execution Alias escaping the Job Object, double-quoted path rewriting, ANSI-C quoting, `find ./` prefix, `head -n -N`) with PRs #210–#212 fixing three of them.
+Upstream fixes with public credit and links to where each change landed:
+
+| Project | What I contributed | Landed / credit |
+| --- | --- | --- |
+| **[siberanka/Twilight](https://github.com/siberanka/Twilight)** | Provider diagnostics for ModelEngine / BetterModel and inventory-item learning after clicks, drags and hand swaps — PRs [#6](https://github.com/siberanka/Twilight/pull/6), [#7](https://github.com/siberanka/Twilight/pull/7) | Shipped in **[v1.0.7-pre.1](https://github.com/siberanka/Twilight/releases/tag/v1.0.7-pre.1)**; credited in [NOTICE](https://github.com/siberanka/Twilight/blob/master/NOTICE), [CHANGELOG](https://github.com/siberanka/Twilight/blob/master/CHANGELOG.md) and the release commit (`Co-authored-by`) |
+| **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** | 5 reproduced bug reports ([#204](https://github.com/QwinkleTee/fastsh/issues/204)–[#208](https://github.com/QwinkleTee/fastsh/issues/208)) and 3 fixes with tests: ANSI-C `$'...'` quoting ([#212](https://github.com/QwinkleTee/fastsh/pull/212)), GNU `head -n -N` ([#211](https://github.com/QwinkleTee/fastsh/pull/211)), `find .` prefix ([#210](https://github.com/QwinkleTee/fastsh/pull/210)) | Shipped in **[v2.0.0](https://github.com/QwinkleTee/fastsh/releases/tag/v2.0.0)**; credited in the release notes |
+| **[anomalyco/browse](https://github.com/anomalyco/browse)** | 5 bug reports on the Firefox WebExtension driver (isolated-world scripts, console capture, network-quiet, native dialog hang, broken `Unsupported` error messages — [#647](https://github.com/anomalyco/browse/issues/647)) | Fixed upstream in [#622](https://github.com/anomalyco/browse/pull/622)–[#624](https://github.com/anomalyco/browse/pull/624) and [#648](https://github.com/anomalyco/browse/pull/648) (credits the report) |
 
 ## Toolbox
 
